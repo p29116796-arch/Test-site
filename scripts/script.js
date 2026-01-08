@@ -59,14 +59,6 @@ const products = [
         category: "audio",
         image: "images/orig2.jpg",
         description: "Колонки со встроенным bluetooth"
-    },
-    {
-        id: 7,
-        name: "Пример товара",
-        price: 300,
-        category: "audio",
-        image: "images/keychain3.jpg",
-        description: "Описание"
     }
 ];
 
@@ -1229,4 +1221,5 @@ function testCompareManually() {
         console.log("В compareItems:", compareItems);
         console.log("Счетчик сравнения:", document.querySelector('.compare-counter')?.textContent);
     }, 500);
+
 }
