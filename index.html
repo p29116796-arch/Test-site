@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechGadgets - Главная</title>
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+    <!-- Анимированный фон -->
+<div class="gradient-dots"></div>
+<div class="waves"></div>
+    <!-- Шапка сайта -->
+    <header>
+        <div class="container">
+            <div class="logo">
+                <img src="images/logo.png" alt="TechGadgets Логотип">
+                <h1>TechGadgets</h1>
+            </div>
+            
+            <div class="search-container">
+                <input type="text" id="searchInput" placeholder="🔍 Поиск гаджетов..." class="search-input">
+                <div id="searchResults" class="search-results"></div>
+            </div>
+            
+            <nav>
+    <ul>
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="catalog.html">Каталог</a></li>
+        <li><a href="cart.html">Корзина <span class="cart-counter">0</span></a></li>
+        <li><a href="compare.html">Сравнение <span class="compare-counter">0</span></a></li>
+    </ul>
+</nav>
+        </div>
+    </header>
+
+    <!-- Основное содержимое -->
+    <main>
+        <div class="container">
+            <section class="hero">
+                <h2>Добро пожаловать в TechGadgets!</h2>
+                <p>Современные гаджеты и технологичные аксессуары для вашего комфорта. Инновации, которые меняют жизнь.</p>
+                
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-number">500+</span>
+                        <span class="stat-label">клиентов</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">50+</span>
+                        <span class="stat-label">товаров</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">24/7</span>
+                        <span class="stat-label">поддержка</span>
+                    </div>
+                </div>
+            </section>
+<!-- После </section> героя, перед featured-products -->
+<section class="promotion-timer">
+    <h3>🎁 Специальная акция!</h3>
+    <div class="timer">
+        <div class="time-block">
+            <span class="time-value" id="timer-hours">24</span>
+            <span class="time-label">часов</span>
+        </div>
+        <div class="time-block">
+            <span class="time-value" id="timer-minutes">00</span>
+            <span class="time-label">минут</span>
+        </div>
+        <div class="time-block">
+            <span class="time-value" id="timer-seconds">00</span>
+            <span class="time-label">секунд</span>
+        </div>
+    </div>
+</section>
+                        <section class="featured-products">
+                <h2>Наши популярные гаджеты</h2>
+                <div class="products-grid">
+                    <!-- Товары будут добавляться через JavaScript -->
+                </div>
+            </section>
+
+            <!-- История просмотров -->
+            <section class="recently-viewed" id="recently-viewed" style="display: none;">
+                <h2>🕒 Вы недавно смотрели</h2>
+                <div class="products-grid">
+                    <!-- Товары будут добавляться через JavaScript -->
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- === МОДАЛЬНОЕ ОКНО БЫСТРОГО ПРОСМОТРА === -->
+<div id="quickViewModal" class="modal">
+    <div class="modal-content">
+        <span class="close-modal">&times;</span>
+        <div id="quickViewContent" class="quick-view-content"></div>
+    </div>
+</div>
+
+    <!-- Подвал сайта -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 TechGadgets. Все права защищены.</p>
+        </div>
+    </footer>
+
+    <script src="scripts/script.js"></script>
+<!-- Чат-бот -->
+<div class="chatbot-widget">
+    <div class="chatbot-toggle">💬</div>
+    <div class="chatbot-container">
+        <div class="chatbot-header">
+            <h4>Помощник TechGadgets</h4>
+            <button class="chatbot-close">×</button>
+        </div>
+        <div class="chatbot-messages" id="chatMessages">
+            <div class="message bot-message">
+                Привет! 👋 Я помощник магазина TechGadgets. Чем могу помочь?
+            </div>
+        </div>
+        <div class="chatbot-input">
+            <input type="text" id="chatInput" placeholder="Задайте вопрос о товарах...">
+            <button id="sendMessage">Отпр</button>
+        </div>
+    </div>
+</div>
+</body>
+</html>

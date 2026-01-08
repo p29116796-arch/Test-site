@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechGadgets - Корзина</title>
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+    <!-- Анимированный фон -->
+<div class="gradient-dots"></div>
+<div class="waves"></div>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <img src="images/logo.png" alt="TechGadgets Логотип">
+                <h1>TechGadgets</h1>
+            </div>
+            <nav>
+    <ul>
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="catalog.html">Каталог</a></li>
+        <li><a href="cart.html">Корзина <span class="cart-counter">0</span></a></li>
+        <li><a href="compare.html">Сравнение <span class="compare-counter">0</span></a></li>
+    </ul>
+            </nav>
+        </div>
+    </header>
+
+   <main>
+    <div class="container">
+        <h2>🛒 Ваша корзина</h2>
+        
+        <div class="cart-container">
+            <div class="cart-items">
+                <!-- Товары в корзине будут добавляться через JavaScript -->
+                <div class="empty-cart">
+                    <p>😔 Ваша корзина пуста</p>
+                    <p>Добавьте гаджеты из каталога!</p>
+                    <a href="catalog.html" class="checkout-btn" style="margin-top: 15px; display: inline-block; text-decoration: none;">
+                        Перейти в каталог
+                    </a>
+                </div>
+            </div>
+
+            <div class="cart-summary">
+                <h3>Итоги заказа</h3>
+                <div class="summary-row">
+                    <span>Товары:</span>
+                    <span id="subtotal-price">0 руб.</span>
+                </div>
+                <div class="summary-row">
+                    <span>Доставка:</span>
+                    <span>Бесплатно</span>
+                </div>
+                <div class="summary-row">
+                    <span>Скидка:</span>
+                    <span style="color: var(--success);">0 руб.</span>
+                </div>
+                <div class="summary-row total">
+                    <span>Итого:</span>
+                    <span id="total-price">0 руб.</span>
+                </div>
+                
+                <a href="order.html" class="checkout-btn">Оформить заказ</a>
+                <a href="catalog.html" class="continue-shopping">← Продолжить покупки</a>
+            </div>
+        </div>
+    </div>
+</main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 TechGadgets. Все права защищены.</p>
+        </div>
+    </footer>
+
+    <script src="scripts/script.js"></script>
+    <!-- Чат-бот -->
+<div class="chatbot-widget">
+    <div class="chatbot-toggle">💬</div>
+    <div class="chatbot-container">
+        <div class="chatbot-header">
+            <h4>Помощник TechGadgets</h4>
+            <button class="chatbot-close">×</button>
+        </div>
+        <div class="chatbot-messages" id="chatMessages">
+            <div class="message bot-message">
+                Привет! 👋 Я помощник магазина TechGadgets. Чем могу помочь?
+            </div>
+        </div>
+        <div class="chatbot-input">
+            <input type="text" id="chatInput" placeholder="Задайте вопрос о товарах...">
+            <button id="sendMessage">Отпр</button>
+        </div>
+    </div>
+</div>
+</body>
+</html>
